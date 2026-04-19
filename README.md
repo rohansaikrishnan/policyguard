@@ -2,8 +2,6 @@
 
 PolicyGuard is a full-stack security tool that audits AWS IAM policies for misconfigurations using AI-powered analysis. It detects critical vulnerabilities, explains attack scenarios in plain English, and generates least-privilege policy rewrites.
 
-**[Live Demo](#)** | **[Backend API Docs](#)**
-
 ---
 
 ## Features
@@ -100,12 +98,6 @@ Visit `http://localhost:3000`
 }
 ```
 This triggers a CRITICAL finding for full admin access — equivalent to AWS root access.
-
----
-
-## Motivation
-
-Built to complement professional IAM review work across 200+ AWS accounts. AWS IAM Access Analyzer detects external resource exposure but doesn't explain findings in plain English or suggest rewrites. PolicyGuard closes that gap.
 
 ---
 
